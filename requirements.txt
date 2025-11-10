@@ -1,0 +1,25 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Background jobs
+apscheduler==3.10.4
+
+# Email
+# SMTP is built-in with Python, no additional package needed
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
